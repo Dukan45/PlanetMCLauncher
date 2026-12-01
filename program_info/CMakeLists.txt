@@ -12,7 +12,7 @@ set(Launcher_CommonName "PlanetMCLauncher")
 set(Launcher_DisplayName "PlanetMC Launcher")
 set(Launcher_AppID "org.prismlauncher.PrismLauncher")
 set(Launcher_Domain "planetmc.fr")
-set(Launcher_Git "https://github.com/PrismLauncher/PrismLauncher")
+set(Launcher_Git "https://github.com/Dukan45/PlanetMCLauncher")
 
 set(Launcher_Name "${Launcher_CommonName}" PARENT_SCOPE)
 set(Launcher_DisplayName "${Launcher_DisplayName}" PARENT_SCOPE)
