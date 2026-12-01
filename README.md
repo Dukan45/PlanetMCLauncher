@@ -1,3 +1,9 @@
+# PlanetMC Launcher
+
+Launcher du réseau PlanetMC, basé sur Prism Launcher (GPL-3.0). **Ce n'est pas Prism Launcher** : ce fork n'est ni approuvé ni affilié au projet Prism Launcher (<https://prismlauncher.org>).
+
+---
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="/program_info/org.prismlauncher.PrismLauncher.logo-darkmode.svg">
